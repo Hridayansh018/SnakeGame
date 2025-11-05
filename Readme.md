@@ -39,11 +39,10 @@ This Snake Game is designed as a **fully object-oriented C++ project**. Each gam
 
 ```
 snake game/
-├── include/
-│   ├── Point.h
-│   ├── Food.h
-│   ├── Snake.h
-│   └── Game.h
+├── Point.h
+├── Food.h
+├── Snake.h
+├── Game.h
 ├── main.cpp
 ├── Makefile          # Optional, for easy compilation
 ```
